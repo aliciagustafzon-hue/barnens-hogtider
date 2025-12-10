@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Kontakt – Barnens Högtider</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito+Sans:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-logo-wrapper">
+            <img
+              src="images/logo.png"
+              alt="Barnens Högtider logotyp"
+              class="brand-logo"
+            />
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">Barnens Högtider</span>
+            <span class="brand-tagline">Gemenskap · Givmildhet · Glädje</span>
+          </div>
+        </a>
+        <nav class="nav-main">
+          <a href="index.html">Om oss</a>
+          <a href="engagera.html">Engagera dig</a>
+          <a href="familjernas-roster.html">Familjernas röster</a>
+          <a href="kontakt.html">Kontakt</a>
+        </nav>
+        <div class="header-cta">
+          <a href="kontakt.html#ansok" class="btn btn-secondary"
+            >Ansök om gåva</a
+          >
+          <a href="donera.html" class="btn btn-primary">Donera nu!</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="subnav">
+      <div class="container subnav-inner">
+        <a href="#kontakta-oss">Kontakta oss</a>
+        <a href="#ansok">Ansök om gåvor</a>
+      </div>
+    </div>
+
+    <main>
+      <section id="kontakta-oss">
+        <div class="container hero">
+          <div class="hero-text">
+            <h1>Kontakt</h1>
+            <p>
+              Har du frågor, vill ansöka om hjälp eller bidra till vår
+              verksamhet? Tveka inte att höra av dig – vi finns här för dig.
+            </p>
+            <p><strong>E-post:</strong> kontakt@barnenshogtider.se</p>
+            <p><strong>Telefon:</strong> 072-123 45 67</p>
+            <p>
+              <strong>Postadress:</strong> Barnens Högtider, Box 123, 211 00
+              Malmö
+            </p>
+          </div>
+          <div class="hero-img">
+            <img src="images/bil.webp" alt="Färgglada leksaksbilar" />
+          </div>
+        </div>
+      </section>
+
+      <section id="ansok">
+        <div class="container">
+          <h2>Ansök om gåvor</h2>
+          <p>
+            Behöver du hjälp inför en högtid? <br />
+            Vi vet att det ibland är svårt att få ekonomin att räcka till
+            presenter. Därför erbjuder vi stöd till föräldrar som vill ge sina
+            barn en gåva vid en högtid – oavsett om det gäller jul, födelsedag,
+            Eid eller något annat firande. Vi behandlar alla ansökningar med
+            respekt, diskretion och omtanke.
+          </p>
+
+          <div class="hero" style="margin-top: 1.5rem">
+            <div class="form-over-bilder">
+              <div class="card">
+                <h3>Gåvoansökan</h3>
+                <form>
+                  <div>
+                    <label for="namn">Ditt fullständiga namn</label>
+                    <input
+                      id="namn"
+                      type="text"
+                      placeholder="För- och efternamn"
+                    />
+                  </div>
+                  <div>
+                    <label for="epost">E-postadress</label>
+                    <input
+                      id="epost"
+                      type="email"
+                      placeholder="namn@example.se"
+                    />
+                  </div>
+                  <div>
+                    <label for="telefon">Telefonnummer</label>
+                    <input
+                      id="telefon"
+                      type="tel"
+                      placeholder="07X-XXX XX XX"
+                    />
+                  </div>
+                  <div>
+                    <label for="hogtid">Vilken högtid gäller ansökan?</label>
+                    <select id="hogtid">
+                      <option>Välj högtid...</option>
+                      <option>Födelsedag</option>
+                      <option>Jul</option>
+                      <option>Eid</option>
+                      <option>Chanukka</option>
+                      <option>Annan högtid</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="barninfo"
+                      >Barnens ålder, intressen & önskemål</label
+                    >
+                    <textarea
+                      id="barninfo"
+                      placeholder="Skriv kortfattat här..."
+                    ></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-primary">
+                    Skicka ansökan
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Barnens Högtider</p>
+        <div class="footer-links">
+          <a href="kontakt.html#ansok">Ansök om gåva</a>
+          <a href="donera.html">Donera här</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

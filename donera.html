@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Donera – Barnens Högtider</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito+Sans:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-logo-wrapper">
+            <img
+              src="images/logo.png"
+              alt="Barnens Högtider logotyp"
+              class="brand-logo"
+            />
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">Barnens Högtider</span>
+            <span class="brand-tagline">Gemenskap · Givmildhet · Glädje</span>
+          </div>
+        </a>
+        <nav class="nav-main">
+          <a href="index.html">Om oss</a>
+          <a href="engagera.html">Engagera dig</a>
+          <a href="familjernas-roster.html">Familjernas röster</a>
+          <a href="kontakt.html">Kontakt</a>
+        </nav>
+        <div class="header-cta">
+          <a href="kontakt.html#ansok" class="btn btn-secondary"
+            >Ansök om gåva</a
+          >
+          <a href="donera.html" class="btn btn-primary">Donera nu!</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="container hero">
+          <div class="hero-text">
+            <h1>Donera till Barnens Högtider</h1>
+            <p>
+              Här kan du välja hur du vill stötta – med pengar via Swish eller
+              genom att ge en present.
+            </p>
+          </div>
+          <div class="hero-img">
+            <img
+              src="images/familj-event.webp"
+              alt="Barn och vuxna vid insamling"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container cards">
+          <div class="card">
+            <span class="badge">Swish</span>
+            <h2>Swisha din gåva</h2>
+            <p><strong>Swish-nummer:</strong> 123-456 78 90 (exempel)</p>
+            <p>Märk din gåva med “Barnens Högtider”.</p>
+          </div>
+
+          <div class="card">
+            <span class="badge">Present</span>
+            <h2>Ge en present</h2>
+            <p>
+              Följ önskelistorna under
+              <a href="engagera.html#blivolontär">Engagera dig</a>, köp en gåva
+              och lämna in den på en insamlingsplats.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Barnens Högtider</p>
+        <div class="footer-links">
+          <a href="kontakt.html#ansok">Ansök om gåva</a>
+          <a href="donera.html">Donera här</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

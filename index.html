@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Om oss – Barnens Högtider</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito+Sans:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-logo-wrapper">
+            <img
+              src="images/logo.png"
+              alt="Barnens Högtider logotyp"
+              class="brand-logo"
+            />
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">Barnens Högtider</span>
+            <span class="brand-tagline">Gemenskap · Givmildhet · Glädje</span>
+          </div>
+        </a>
+        <nav class="nav-main">
+          <a href="index.html">Om oss</a>
+          <a href="engagera.html">Engagera dig</a>
+          <a href="familjernas-roster.html">Familjernas röster</a>
+          <a href="kontakt.html">Kontakt</a>
+        </nav>
+        <div class="header-cta">
+          <a href="kontakt.html#ansok" class="btn btn-secondary"
+            >Ansök om gåva</a
+          >
+          <a href="donera.html" class="btn btn-primary">Donera nu!</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="subnav">
+      <div class="container subnav-inner">
+        <a href="#om-oss">Om oss</a>
+        <a href="#syfte">Syfte</a>
+        <a href="#historik">Historik</a>
+        <a href="#statistik">Statistik & resultat</a>
+      </div>
+    </div>
+
+    <main>
+      <section id="om-oss">
+        <div class="container hero">
+          <div class="hero-text">
+            <h1>Gemenskap, givmildhet, glädje</h1>
+            <p>
+              Barnens Högtider är en ideell förening som verkar för att alla
+              barn ska få möjlighet att uppleva glädje och gemenskap under årets
+              högtider – oavsett familjens ekonomi.
+            </p>
+            <p>
+              Genom gåvor, donationer och volontärinsatser stöttar vi
+              barnfamiljer inför till exempel jul, Eid, födelsedagar och
+              skolstarter.
+            </p>
+          </div>
+          <div class="hero-img">
+            <img
+              src="images/barn-dator.webp"
+              alt="Två barn som jublar framför en dator"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="syfte">
+        <div class="container">
+          <h2>Syfte</h2>
+          <p>
+            Vi vill att varje barn ska få känna sig speciell vid årets högtider
+            – vare sig det är jul, födelsedag, Eid eller något annat firande.
+            För många familjer är presenter en omöjlig kostnad, och det är där
+            vi kommer in.
+          </p>
+          <p>
+            Genom att samla in gåvor och donationer gör vi det möjligt för
+            föräldrar att ge sina barn presenter, även när ekonomin inte räcker
+            till. Vårt arbete handlar om glädje, tillhörighet och hopp.
+          </p>
+        </div>
+      </section>
+
+      <section id="historik">
+        <div class="container hero">
+          <div class="hero-text">
+            <h2>Historik</h2>
+            <p>
+              Barnens Högtider startade 2023 med små insamlingar bland vänner
+              och lokala företag inför jul. Gensvaret var stort, och det som
+              började i liten skala växte snabbt till en ideell förening med
+              volontärer och givare från hela regionen.
+            </p>
+            <p>
+              I dag stöttar vi familjer inför flera olika högtider varje år.
+            </p>
+          </div>
+          <div class="hero-img">
+            <img
+              src="images/familj-event.webp"
+              alt="Vuxna och barn vid ett festligt event"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="statistik">
+        <div class="container">
+          <h2>Statistik och resultat</h2>
+          <p>Exempel från vårt senaste verksamhetsår:</p>
+
+          <div class="stats-grid">
+            <div class="stat-box">
+              <strong>500</strong>
+              <span>gåvor delades ut till barnfamiljer</span>
+            </div>
+            <div class="stat-box">
+              <strong>100&nbsp;000 kr</strong>
+              <span>samlades in i donationer</span>
+            </div>
+            <div class="stat-box">
+              <strong>80+</strong>
+              <span>volontärer engagerade sig</span>
+            </div>
+            <div class="stat-box">
+              <strong>300+</strong>
+              <span>barn fick uppleva en extra fin högtid</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Barnens Högtider</p>
+        <div class="footer-links">
+          <a href="kontakt.html#ansok">Ansök om gåva</a>
+          <a href="donera.html">Donera här</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

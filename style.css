@@ -1,0 +1,398 @@
+:root {
+  --bg: #f4f3ee;
+  --text: #432a23;
+  --blue: #5bb4ce;
+  --red: #ef5a50;
+  --green: #92b646;
+  --yellow: #fcbe38;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Nunito Sans", system-ui, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+main {
+  padding-bottom: 3rem;
+}
+
+section {
+  padding: 3rem 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Fredoka One", system-ui, sans-serif;
+}
+
+/* HEADER & NAV */
+
+header {
+  background: #ffffff;
+  border-bottom: 1px solid rgba(67, 42, 35, 0.15);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  height: 4.8rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* LOGOTYP – tydligt mellanrum runt */
+.brand-logo-wrapper {
+  padding: 0.4rem;
+  border-radius: 999px;
+  background: #ffffff;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+  margin-right: 0.4rem;
+}
+
+.brand-logo {
+  height: 56px;
+  width: auto;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.brand-name {
+  font-family: "Fredoka One", system-ui, sans-serif;
+  font-size: 1.1rem;
+}
+
+.brand-tagline {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+/* huvudmeny */
+
+.nav-main {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  font-size: 0.95rem;
+}
+
+.nav-main a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 600;
+  position: relative;
+}
+
+.nav-main a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -0.25rem;
+  width: 0;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--yellow);
+  transition: width 0.18s ease;
+}
+
+.nav-main a:hover::after {
+  width: 100%;
+}
+
+/* header-cta */
+
+.header-cta {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--red);
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background: var(--blue);
+  color: #ffffff;
+}
+
+/* Subnav */
+
+.subnav {
+  background: rgba(67, 42, 35, 0.06);
+  border-top: 1px solid rgba(67, 42, 35, 0.1);
+  border-bottom: 1px solid rgba(67, 42, 35, 0.1);
+}
+
+.subnav-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  padding: 0.7rem 0;
+  font-size: 0.9rem;
+}
+
+.subnav-inner a {
+  text-decoration: none;
+  color: var(--text);
+}
+
+/* Hero */
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.hero-text p {
+  margin-top: 0.8rem;
+  max-width: 32rem;
+}
+
+.hero-img img {
+  border-radius: 1.5rem;
+}
+
+/* Cards & lists */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.7rem;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 1.3rem;
+  padding: 1.4rem 1.4rem 1.2rem;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.05);
+}
+
+.card img {
+  border-radius: 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(252, 190, 56, 0.35);
+  margin-bottom: 0.6rem;
+}
+
+.highlight-list {
+  list-style: none;
+  margin-top: 0.5rem;
+}
+
+.highlight-list li {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 0.4rem;
+}
+
+.highlight-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: var(--green);
+  margin-top: 0.45rem;
+}
+
+/* Table */
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  margin-top: 1rem;
+}
+
+.table th,
+.table td {
+  padding: 0.6rem 0.7rem;
+  border-bottom: 1px solid rgba(67, 42, 35, 0.18);
+  text-align: left;
+}
+
+.table th {
+  background: rgba(91, 180, 206, 0.2);
+}
+
+/* Stats */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.stat-box {
+  background: #ffffff;
+  border-radius: 1rem;
+  padding: 1rem 1.1rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.stat-box strong {
+  display: block;
+  font-size: 1.4rem;
+  margin-bottom: 0.25rem;
+}
+
+/* Form */
+
+form {
+  display: grid;
+  gap: 0.9rem;
+}
+
+label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+input,
+textarea,
+select {
+  border-radius: 0.9rem;
+  border: 1px solid rgba(67, 42, 35, 0.25);
+  padding: 0.6rem 0.8rem;
+  font-family: inherit;
+  font-size: 0.9rem;
+  background: #ffffff;
+}
+
+textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+/* Calendar */
+
+.calendar {
+  background: #ffffff;
+  border-radius: 1.3rem;
+  padding: 1.3rem;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.05);
+  font-size: 0.9rem;
+}
+
+/* Reviews */
+
+.review-list {
+  list-style: none;
+  margin-top: 0.7rem;
+}
+
+.review-list li {
+  margin-bottom: 0.4rem;
+}
+
+/* Footer */
+
+footer {
+  border-top: 1px solid rgba(67, 42, 35, 0.14);
+  padding: 1.5rem 0 2rem;
+  font-size: 0.85rem;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.footer-links {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .header-inner {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 0.7rem 0;
+  }
+
+  .nav-main {
+    order: 3;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .header-cta {
+    order: 2;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav-main {
+    justify-content: flex-start;
+    gap: 0.8rem;
+    font-size: 0.85rem;
+  }
+
+  .hero-img {
+    order: -1;
+  }
+}

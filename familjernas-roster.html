@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Familjernas röster – Barnens Högtider</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito+Sans:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-logo-wrapper">
+            <img
+              src="images/logo.png"
+              alt="Barnens Högtider logotyp"
+              class="brand-logo"
+            />
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">Barnens Högtider</span>
+            <span class="brand-tagline">Gemenskap · Givmildhet · Glädje</span>
+          </div>
+        </a>
+        <nav class="nav-main">
+          <a href="index.html">Om oss</a>
+          <a href="engagera.html">Engagera dig</a>
+          <a href="familjernas-roster.html">Familjernas röster</a>
+          <a href="kontakt.html">Kontakt</a>
+        </nav>
+        <div class="header-cta">
+          <a href="kontakt.html#ansok" class="btn btn-secondary"
+            >Ansök om gåva</a
+          >
+          <a href="donera.html" class="btn btn-primary">Donera nu!</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="subnav">
+      <div class="container subnav-inner">
+        <a href="#berattelser">Berättelser från familjer</a>
+        <a href="#recensioner">Recensioner</a>
+      </div>
+    </div>
+
+    <main>
+      <section id="berattelser">
+        <div class="container">
+          <h1>Familjernas röster</h1>
+
+          <div class="cards">
+            <div class="card">
+              <img
+                src="images/barn-och-vuxna.webp"
+                alt="Barn och vuxna tillsammans"
+              />
+              <h3>“Vi är så tacksamma för Barnens Högtider.”</h3>
+              <p>
+                "Vår dotter Alva fyllde fem och sonen Leo skulle fylla åtta, vi
+                hade inte råd med presenter. Genom en vän fick vi kontakt med
+                Barnens högtider – och det förändrade allt. Alva fick en docka
+                hon drömt om, Leo ett byggset med dinosaurier. Det var så fint
+                inslaget, med kort och ballonger. <br />
+                Mvh, Familjen Stein"
+              </p>
+            </div>
+
+            <div class="card">
+              <img
+                src="images/hjarta.webp"
+                alt="Leksakshäst och nalle framför julgran"
+              />
+              <h3>“Vår jul blev ljus igen.”</h3>
+              <p>
+                Förra julen var tuff för oss. Efter att ha förlorat jobbet och
+                med höga kostnader för boende och mat, kändes det omöjligt att
+                kunna ge våra barn något alls. Tack vare Barnens Högtider fick
+                våra barn julklappar som gjorde deras dag speciell. <br />
+                Vänliga hälsningar, Familjen Karlsson"
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="recensioner">
+        <div class="container hero">
+          <div class="hero-text">
+            <h2>Recensioner</h2>
+            <ul class="review-list">
+              <li>
+                “Vi fick hjälp inför vår sons födelsedag – han blev så glad!”
+              </li>
+              <li>
+                “Presenten kom i tid och var jättefin. Det gjorde hela dagen
+                speciell.”
+              </li>
+              <li>
+                “Det var enkelt att ansöka och vi kände oss verkligen sedda.”
+              </li>
+              <li>
+                “Otroligt värdefull hjälp. Vår son pratar fortfarande om sin
+                födelsedag.”
+              </li>
+            </ul>
+          </div>
+          <div class="hero-img">
+            <div class="cards">
+              <div class="card">
+                <img src="images/flicka-portratt.webp" alt="Leende flicka" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Barnens Högtider</p>
+        <div class="footer-links">
+          <a href="kontakt.html#ansok">Ansök om gåva</a>
+          <a href="donera.html">Donera här</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
